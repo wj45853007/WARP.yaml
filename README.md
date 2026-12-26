@@ -9,7 +9,7 @@
 
 ### 🚀 一键部署
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/CMToolbox/WARP.yaml)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/wj45853007/WARP.yaml)
 
 1. 设置变量并绑定 KV 命名空间：
   - 变量名称填写**ADMIN**，值则为你的管理员密码，后点击 `保存`即可。
